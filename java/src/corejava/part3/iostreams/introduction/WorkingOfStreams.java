@@ -1,4 +1,4 @@
-package corejava.part3.streams.introduction;
+package corejava.part3.iostreams.introduction;
 
 import java.io.File;
 import java.io.FileInputStream;
@@ -7,6 +7,8 @@ import java.io.IOException;
 
 public class WorkingOfStreams {
     static void main(String[] args) throws IOException {
+
+
         FileOutputStream fos = new FileOutputStream("D:\\streams\\streams.txt");
 
         fos.write("Ahh shit here we go again!!!".getBytes());

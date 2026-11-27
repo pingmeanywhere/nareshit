@@ -13,32 +13,35 @@ public class MergeTwoSortedLists {
 
     static ListNode mergeTwoLists(ListNode list1, ListNode list2) {
 
+        ListNode temp = new ListNode(0);
+        ListNode tail = temp;
+
         while (list1 != null && list2 != null) {
-            // list2 is small or equal to list1
-            System.out.println("PRINT LIST1");
-            printLL(list1);
-            System.out.println("PRINT LIST2");
-            printLL(list2);
 
             if (list2.val < list1.val) {
-                ListNode temp = new ListNode(list2.val);
-                temp.next = list1.next;
-                list1 = temp;
+                tail.next = list2;
                 list2 = list2.next;
             } else {
-                list1 = list2.next;
+                tail.next = list1;
+                list1 = list1.next;
             }
+            tail = tail.next;
+        }
 
+        if (list1 != null) {
+            tail.next = list1;
+        } else {
+            tail.next = list2;
         }
 
 
-        return list1;
+        return temp.next;
     }
 
     static void main(String[] args) {
 
-        int[] input1 = {4, 2, 1};
-        int[] input2 = {4, 3, 1};
+        int[] input1 = {5, 4, 3, 2, 0};
+        int[] input2 = {8, 6, 5, 2, 2, 1};
 
         ListNode l1 = null;
         for (int i : input1) {
