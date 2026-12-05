@@ -1,4 +1,4 @@
-package corejava.part3.collections.lecture8;
+package corejava.part3.collections.arraylist;
 
 import java.util.Vector;
 
