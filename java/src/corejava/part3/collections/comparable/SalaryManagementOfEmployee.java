@@ -1,4 +1,4 @@
-package corejava.part3.collections.lecture9;
+package corejava.part3.collections.comparable;
 
 import java.util.ArrayList;
 import java.util.Collections;

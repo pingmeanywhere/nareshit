@@ -3,7 +3,7 @@ package com.myjdbc.statement;
 import java.sql.Connection;
 import java.sql.DriverManager;
 
-public class DBConnection {
+class DBConnection {
 
     static String driver = "oracle.jdbc.OracleDriver";
     static String url = "jdbc:oracle:thin:@localhost:1521:FREE";

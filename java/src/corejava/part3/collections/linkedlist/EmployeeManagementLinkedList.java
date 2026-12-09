@@ -1,4 +1,4 @@
-package corejava.part3.collections.lecture11;
+package corejava.part3.collections.linkedlist;
 
 import java.util.Collections;
 import java.util.Iterator;

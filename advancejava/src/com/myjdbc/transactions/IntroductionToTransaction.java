@@ -30,7 +30,7 @@ public class IntroductionToTransaction {
     String lockSeatQuery = "UPDATE TRAINSEATAVAILABILITY SET AVAILABLE_SEATS = AVAILABLE_SEATS - 1\n" +
             "WHERE TRAIN_ID = ? AND JOURNEY_DATE = ? AND CLASS = ? AND AVAILABLE_SEATS > 0;";
     String insertBookingQuery = "INSERT INTO BOOKINGDETAILS VALUES(?, ?, ?, ?, ?);";
-    String getPaymentQuery = "SELECT PAYMENT_STATUS FROM CUSTOMERPAYMENT WHERE  CUSTOMER_ID = ?";
+    String getPaymentQuery = "SELECT PAYMENT_STATUS FROM CUSTOMERPAYMENT WHERE  a = ?";
 
     String confirmBookingQuery = "UPDATE BOOKINGDETAILS SET STATUS = 'CONFIRMED' WHERE  BOOKING_ID = ?";
 
@@ -92,7 +92,7 @@ public class IntroductionToTransaction {
             }
 
             String paymentStatus = rs.getString(1);
-            System.out.println("paymentStatus : " +  paymentStatus);
+            System.out.println("paymentStatus : " + paymentStatus);
             if (paymentStatus.equalsIgnoreCase("SUCCESS")) {
                 PreparedStatement pstmt4 = con.prepareStatement(confirmBookingQuery);
                 pstmt4.setString(1, "B101");
