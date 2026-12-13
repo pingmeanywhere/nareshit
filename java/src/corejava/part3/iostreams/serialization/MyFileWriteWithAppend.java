@@ -1,4 +1,4 @@
-package corejava.part3.iostreams.lecture2;
+package corejava.part3.iostreams.serialization;
 
 import java.io.*;
 
