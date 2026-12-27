@@ -6,7 +6,5 @@ public class WhatIsLinkedHashMap {
 
     static void main(String[] args) {
         LinkedHashMap<Integer, String> linkedHashMap = new LinkedHashMap<>();
-
-
     }
 }
