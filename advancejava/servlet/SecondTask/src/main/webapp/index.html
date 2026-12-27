@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+
+<style>
+	form {
+		padding: 10px;
+		border: 1px solid #e3e3e3;
+		border-radius: 8px;
+		margin-top: 10px;
+	}
+	
+	body {
+	display: flex;
+	flex-direction: column;
+	}
+
+</style>
+<body
+	style="display: flex; justify-content: center; height: 100vh; align-items: center;">
+
+
+	<form action="user" method="post">
+	
+		<div>
+			<label for="name">Enter User Name</label> 
+			<input type="text" id="name" name="name">
+		</div>
+		<div>
+			<label for="password">Enter password</label> 
+			<input type="password" id="password" name="password">
+		</div>
+
+		<button type="submit">Submit</button>
+	</form>
+	
+	
+	<div>----------------------------------------</div>
+	
+	
+		<form action="product" method="post">
+	
+		<div>
+			<label for="prodname">Enter Product Name</label> 
+			<input type="text" id="prodname" name="prodname">
+		</div>
+	
+		<div>
+			<label for="prodid">Enter Product ID</label> 
+			<input type="text" id="prodid" name="prodid">
+		</div>
+	
+		<div>
+			<label for="prodquantity">Enter Product Quantity</label> 
+			<input type="text" id="prodquantity" name="prodquantity">
+		</div>
+	
+		<div>
+			<label for="prodprice">Enter Product Price</label> 
+			<input type="text" id="prodprice" name="prodprice">
+		</div>
+
+
+		<button type="submit">Get Data</button>
+	</form>
+
+</body>
+</html>

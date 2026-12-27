@@ -45,7 +45,7 @@ public class PreparedStatementAssignment {
                 System.out.println("Failed to add the book");
             }
         } catch (Exception e) {
-            // TODO: handle exception
+
         }
     }
 

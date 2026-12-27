@@ -1,2 +1,14 @@
-2026/12/13-10:47:42.866 1340 Creating DB D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata since it was missing.
-2026/12/13-10:47:42.872 1340 Reusing MANIFEST D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/12/26-18:59:19.133 1fd4 Recovering log #270
+2026/12/26-18:59:19.133 1fd4 Level-0 table #272: started
+2026/12/26-18:59:19.136 1fd4 Level-0 table #272: 124 bytes OK
+2026/12/26-18:59:19.143 1fd4 Delete type=0 #270
+2026/12/26-18:59:19.143 1fd4 Delete type=3 #268
+2026/12/26-18:59:19.144 aa4 Compacting 4@0 + 1@1 files
+2026/12/26-18:59:19.148 aa4 Generated table #274@0: 14 keys, 254 bytes
+2026/12/26-18:59:19.148 aa4 Compacted 4@0 + 1@1 files => 254 bytes
+2026/12/26-18:59:19.150 aa4 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/26-18:59:19.151 aa4 Delete type=2 #261
+2026/12/26-18:59:19.151 aa4 Delete type=2 #263
+2026/12/26-18:59:19.151 aa4 Delete type=2 #266
+2026/12/26-18:59:19.151 aa4 Delete type=2 #269
+2026/12/26-18:59:19.151 aa4 Delete type=2 #272

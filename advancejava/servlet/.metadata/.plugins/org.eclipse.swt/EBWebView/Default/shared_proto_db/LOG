@@ -1,2 +1,5 @@
-2026/12/13-10:47:42.874 1340 Creating DB D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db since it was missing.
-2026/12/13-10:47:42.879 1340 Reusing MANIFEST D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
+2026/12/26-18:59:19.148 1fd4 Recovering log #250
+2026/12/26-18:59:19.148 1fd4 Level-0 table #252: started
+2026/12/26-18:59:19.148 1fd4 Level-0 table #252: 0 bytes OK
+2026/12/26-18:59:19.155 1fd4 Delete type=0 #250
+2026/12/26-18:59:19.155 1fd4 Delete type=3 #248

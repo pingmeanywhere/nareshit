@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+
+
+<style>
+body {
+	display: flex;
+	height: 100vh;
+	align-items: center;
+	justify-content: center;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 20px;
+	width: 300px;
+	border: 2px solid olivedrab;
+	border-radius: 8px;
+	align-items: center;
+}
+
+form div {
+	width: 100%;
+}
+
+form input {
+	width: 100%;
+	padding: 8px 0;
+	margin-top: 4px;
+	border: none;
+	outline: none;
+	border-bottom: 2px solid #0086ed;
+	font-size: 20px;
+}
+
+form button {
+	width: 100%;
+	padding: 12px;
+	background-color: #0086ed;
+	border: none;
+	cursor: pointer;
+	margin-top: 10px;
+}
+</style>
+</head>
+<body>
+
+	<form action="calculate" method="post">
+		<h1>Employee Bonus Calculation</h1>
+		<div>
+			<label for="name"> Employee Name : </label>
+			<div>
+				<input type="text" id="name" name="name" />
+			</div>
+		</div>
+
+		<div>
+			<label for="empid"> Employee Id : </label>
+			<div>
+				<input type="text" id="empid" name="empid" />
+			</div>
+		</div>
+
+		<div>
+			<label for="salary"> Basic Salary : </label>
+			<div>
+				<input type="number" id="salary" name="salary" />
+			</div>
+		</div>
+
+		<div>
+			<label for="bonus"> Bonus Precentage : </label>
+			<div>
+				<input type="number" id="bonus" name="bonus" />
+			</div>
+		</div>
+
+		<button type="submit">Submit</button>
+	</form>
+
+</body>
+</html>

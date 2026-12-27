@@ -7,3 +7,903 @@
 2026-12-13 05:17:42.863: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-12-13 05:17:42.863: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-12-13 05:17:49.530: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:17:57.631: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:17:57.631: [INFO] Profiles total count: 1
+2026-12-16 13:17:57.631: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:17:57.631: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:17:57.631: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:17:57.631: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 13:17:57.632: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 13:17:57.632: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 13:17:57.632: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:18:24.583: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:25:32.540: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:25:32.540: [INFO] Profiles total count: 1
+2026-12-16 13:25:32.541: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:25:32.541: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:25:32.541: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:25:32.541: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 13:25:32.541: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 13:25:32.541: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 13:25:32.541: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:25:32.631: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:25:33.333: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:25:33.333: [INFO] Profiles total count: 1
+2026-12-16 13:25:33.333: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:25:33.333: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:25:33.333: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:25:33.333: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 13:25:33.333: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 13:25:33.333: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 13:25:33.333: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:25:56.132: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:45:07.486: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:45:07.486: [INFO] Profiles total count: 1
+2026-12-16 13:45:07.486: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:45:07.486: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:45:07.486: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:45:07.486: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 13:45:07.486: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 13:45:07.486: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 13:45:07.486: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:45:11.439: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:45:23.980: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:45:23.980: [INFO] Profiles total count: 1
+2026-12-16 13:45:23.980: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:45:23.980: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:45:23.980: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:45:23.980: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 13:45:23.980: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 13:45:23.980: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 13:45:23.980: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:45:34.849: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:50:23.787: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:50:23.787: [INFO] Profiles total count: 1
+2026-12-16 13:50:23.787: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:50:23.788: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-16 13:50:23.788: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-16 13:50:23.788: [INFO] OnDoneLoading sync enabled: 0
+2026-12-16 13:50:23.788: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-16 13:50:23.788: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-16 13:50:23.788: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-16 13:58:10.947: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:19:57.516: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:19:57.516: [INFO] Profiles total count: 1
+2026-12-17 06:19:57.516: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:19:57.516: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:19:57.516: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:19:57.516: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:19:57.516: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:19:57.516: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:19:57.516: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:19:57.657: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:23:14.466: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:23:14.466: [INFO] Profiles total count: 1
+2026-12-17 06:23:14.466: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:23:14.466: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:23:14.466: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:23:14.466: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:23:14.466: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:23:14.466: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:23:14.466: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:23:21.180: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:28:59.644: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:28:59.644: [INFO] Profiles total count: 1
+2026-12-17 06:28:59.644: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:28:59.644: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:28:59.644: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:28:59.644: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:28:59.644: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:28:59.644: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:28:59.644: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:29:04.714: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:29:26.366: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:29:26.366: [INFO] Profiles total count: 1
+2026-12-17 06:29:26.366: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:29:26.366: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:29:26.366: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:29:26.366: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:29:26.366: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:29:26.366: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:29:26.367: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:29:31.886: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:48:14.012: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:48:14.012: [INFO] Profiles total count: 1
+2026-12-17 06:48:14.013: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:48:14.013: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:48:14.013: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:48:14.013: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:48:14.013: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:48:14.013: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:48:14.013: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:48:22.103: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:49:50.325: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:49:50.325: [INFO] Profiles total count: 1
+2026-12-17 06:49:50.325: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:49:50.325: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:49:50.325: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:49:50.325: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:49:50.325: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:49:50.325: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:49:50.325: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:50:00.633: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:50:30.570: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:50:30.570: [INFO] Profiles total count: 1
+2026-12-17 06:50:30.570: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:50:30.570: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:50:30.570: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:50:30.570: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:50:30.570: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:50:30.570: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:50:30.570: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:52:20.211: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:52:52.406: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:52:52.406: [INFO] Profiles total count: 1
+2026-12-17 06:52:52.406: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:52:52.406: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:52:52.406: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:52:52.406: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:52:52.406: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:52:52.406: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:52:52.406: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:54:01.490: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:54:32.173: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:54:32.173: [INFO] Profiles total count: 1
+2026-12-17 06:54:32.173: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:54:32.173: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 06:54:32.173: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 06:54:32.173: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 06:54:32.173: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 06:54:32.173: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 06:54:32.173: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 06:55:53.384: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 07:05:08.539: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 07:05:08.539: [INFO] Profiles total count: 1
+2026-12-17 07:05:08.539: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 07:05:08.539: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 07:05:08.539: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 07:05:08.539: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 07:05:08.539: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 07:05:08.539: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 07:05:08.539: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 07:10:12.046: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:48:15.848: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:48:15.848: [INFO] Profiles total count: 1
+2026-12-17 12:48:15.848: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:48:15.848: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:48:15.848: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:48:15.848: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 12:48:15.848: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 12:48:15.848: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 12:48:15.848: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:48:16.846: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:49:55.562: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:49:55.562: [INFO] Profiles total count: 1
+2026-12-17 12:49:55.562: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:49:55.562: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:49:55.563: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:49:55.563: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 12:49:55.563: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 12:49:55.563: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 12:49:55.563: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:51:15.250: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:52:06.762: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:52:06.762: [INFO] Profiles total count: 1
+2026-12-17 12:52:06.762: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:52:06.762: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:52:06.762: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:52:06.762: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 12:52:06.762: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 12:52:06.762: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 12:52:06.762: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:52:06.861: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:53:36.593: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:53:36.593: [INFO] Profiles total count: 1
+2026-12-17 12:53:36.593: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:53:36.593: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:53:36.593: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:53:36.593: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 12:53:36.593: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 12:53:36.593: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 12:53:36.593: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:54:00.345: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:57:13.428: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:57:13.428: [INFO] Profiles total count: 1
+2026-12-17 12:57:13.428: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:57:13.428: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 12:57:13.428: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 12:57:13.428: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 12:57:13.428: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 12:57:13.428: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 12:57:13.428: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 12:57:33.903: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:09:15.011: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:09:15.011: [INFO] Profiles total count: 1
+2026-12-17 13:09:15.011: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:09:15.011: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:09:15.011: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:09:15.011: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:09:15.011: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:09:15.011: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:09:15.011: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:09:24.818: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:09:30.902: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:09:30.902: [INFO] Profiles total count: 1
+2026-12-17 13:09:30.902: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:09:30.902: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:09:30.902: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:09:30.902: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:09:30.902: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:09:30.902: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:09:30.902: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:09:31.073: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:10:20.307: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:10:20.307: [INFO] Profiles total count: 1
+2026-12-17 13:10:20.307: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:10:20.307: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:10:20.307: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:10:20.307: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:10:20.307: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:10:20.307: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:10:20.307: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:10:49.046: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:21:39.084: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:21:39.084: [INFO] Profiles total count: 1
+2026-12-17 13:21:39.084: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:21:39.084: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:21:39.084: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:21:39.084: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:21:39.084: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:21:39.084: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:21:39.084: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:21:39.203: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:23:07.768: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:23:07.768: [INFO] Profiles total count: 1
+2026-12-17 13:23:07.768: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:23:07.768: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:23:07.768: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:23:07.768: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:23:07.768: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:23:07.768: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:23:07.768: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:24:12.189: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:26:47.016: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:26:47.016: [INFO] Profiles total count: 1
+2026-12-17 13:26:47.016: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:26:47.016: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:26:47.016: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:26:47.016: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:26:47.016: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:26:47.016: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:26:47.016: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:27:58.524: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:28:04.771: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:28:04.771: [INFO] Profiles total count: 1
+2026-12-17 13:28:04.771: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:28:04.771: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:28:04.771: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:28:04.771: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:28:04.771: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:28:04.771: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:28:04.771: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:28:04.931: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:28:34.344: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:28:34.344: [INFO] Profiles total count: 1
+2026-12-17 13:28:34.344: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:28:34.344: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:28:34.344: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:28:34.344: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:28:34.344: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:28:34.344: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:28:34.344: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:28:34.507: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:29:06.468: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:29:06.468: [INFO] Profiles total count: 1
+2026-12-17 13:29:06.468: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:29:06.468: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:29:06.468: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:29:06.468: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:29:06.468: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:29:06.468: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:29:06.468: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:30:43.808: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 13:36:21.584: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:36:21.584: [INFO] Profiles total count: 1
+2026-12-17 13:36:21.584: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:36:21.585: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-17 13:36:21.585: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-17 13:36:21.585: [INFO] OnDoneLoading sync enabled: 0
+2026-12-17 13:36:21.585: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-17 13:36:21.585: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-17 13:36:21.585: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-17 15:02:07.074: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 04:13:13.856: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 04:13:13.856: [INFO] Profiles total count: 1
+2026-12-18 04:13:13.856: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 04:13:13.856: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 04:13:13.856: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 04:13:13.856: [INFO] OnDoneLoading sync enabled: 0
+2026-12-18 04:13:13.856: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-18 04:13:13.856: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-18 04:13:13.856: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 04:15:47.114: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 04:23:11.778: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 04:23:11.778: [INFO] Profiles total count: 1
+2026-12-18 04:23:11.778: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 04:23:11.778: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 04:23:11.778: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 04:23:11.778: [INFO] OnDoneLoading sync enabled: 0
+2026-12-18 04:23:11.778: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-18 04:23:11.778: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-18 04:23:11.778: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 04:27:57.885: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 13:38:18.050: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 13:38:18.050: [INFO] Profiles total count: 1
+2026-12-18 13:38:18.050: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 13:38:18.050: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 13:38:18.050: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 13:38:18.050: [INFO] OnDoneLoading sync enabled: 0
+2026-12-18 13:38:18.050: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-18 13:38:18.050: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-18 13:38:18.050: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 13:38:27.382: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 13:42:01.230: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 13:42:01.230: [INFO] Profiles total count: 1
+2026-12-18 13:42:01.230: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 13:42:01.230: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 13:42:01.230: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 13:42:01.230: [INFO] OnDoneLoading sync enabled: 0
+2026-12-18 13:42:01.230: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-18 13:42:01.230: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-18 13:42:01.230: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 13:42:08.502: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-18 13:44:36.701: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 13:44:36.701: [INFO] Profiles total count: 1
+2026-12-18 13:44:36.701: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 13:44:36.701: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-18 13:44:36.701: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-18 13:44:36.701: [INFO] OnDoneLoading sync enabled: 0
+2026-12-18 13:44:36.701: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-18 13:44:36.701: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-18 13:44:36.701: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 03:27:29.213: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 05:51:25.570: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 05:51:25.570: [INFO] Profiles total count: 1
+2026-12-19 05:51:25.570: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 05:51:25.570: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 05:51:25.570: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 05:51:25.570: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 05:51:25.570: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 05:51:25.570: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 05:51:25.570: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 05:51:47.103: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:10:28.873: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:10:28.873: [INFO] Profiles total count: 1
+2026-12-19 06:10:28.873: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:10:28.873: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:10:28.873: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:10:28.873: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:10:28.873: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:10:28.873: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:10:28.873: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:10:29.402: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:10:40.093: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:10:40.093: [INFO] Profiles total count: 1
+2026-12-19 06:10:40.093: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:10:40.093: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:10:40.093: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:10:40.093: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:10:40.093: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:10:40.093: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:10:40.093: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:10:42.985: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:11:38.912: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:11:38.912: [INFO] Profiles total count: 1
+2026-12-19 06:11:38.912: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:11:38.912: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:11:38.912: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:11:38.912: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:11:38.912: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:11:38.912: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:11:38.912: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:11:41.448: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:12:13.690: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:12:13.690: [INFO] Profiles total count: 1
+2026-12-19 06:12:13.690: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:12:13.690: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:12:13.690: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:12:13.690: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:12:13.690: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:12:13.690: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:12:13.690: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:12:23.321: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:13:15.020: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:13:15.020: [INFO] Profiles total count: 1
+2026-12-19 06:13:15.020: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:13:15.020: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:13:15.020: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:13:15.020: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:13:15.020: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:13:15.020: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:13:15.020: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:13:15.144: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:13:28.929: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:13:28.929: [INFO] Profiles total count: 1
+2026-12-19 06:13:28.929: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:13:28.929: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:13:28.929: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:13:28.929: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:13:28.929: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:13:28.929: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:13:28.929: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:13:33.303: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:13:36.545: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:13:36.545: [INFO] Profiles total count: 1
+2026-12-19 06:13:36.545: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:13:36.545: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:13:36.546: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:13:36.546: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:13:36.546: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:13:36.546: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:13:36.546: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:13:50.844: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:15:55.404: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:15:55.404: [INFO] Profiles total count: 1
+2026-12-19 06:15:55.404: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:15:55.404: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:15:55.404: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:15:55.404: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:15:55.404: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:15:55.404: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:15:55.404: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:15:57.920: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:17:22.256: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:17:22.256: [INFO] Profiles total count: 1
+2026-12-19 06:17:22.256: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:17:22.256: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:17:22.256: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:17:22.256: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:17:22.256: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:17:22.256: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:17:22.256: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:17:24.980: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:18:02.233: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:18:02.233: [INFO] Profiles total count: 1
+2026-12-19 06:18:02.233: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:18:02.233: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:18:02.233: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:18:02.233: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:18:02.233: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:18:02.233: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:18:02.233: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:18:11.742: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:18:30.727: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:18:30.727: [INFO] Profiles total count: 1
+2026-12-19 06:18:30.727: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:18:30.727: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:18:30.727: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:18:30.727: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:18:30.727: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:18:30.727: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:18:30.727: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:20:26.577: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:20:26.620: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:20:26.620: [INFO] Profiles total count: 1
+2026-12-19 06:20:26.620: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:20:26.620: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 06:20:26.620: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 06:20:26.620: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 06:20:26.620: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 06:20:26.620: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 06:20:26.620: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 06:21:56.181: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 13:43:13.799: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 13:43:13.799: [INFO] Profiles total count: 1
+2026-12-19 13:43:13.799: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 13:43:13.799: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 13:43:13.799: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 13:43:13.799: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 13:43:13.799: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 13:43:13.799: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 13:43:13.799: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 13:43:22.124: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-19 13:50:33.802: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 13:50:33.802: [INFO] Profiles total count: 1
+2026-12-19 13:50:33.802: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 13:50:33.802: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-19 13:50:33.802: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-19 13:50:33.802: [INFO] OnDoneLoading sync enabled: 0
+2026-12-19 13:50:33.802: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-19 13:50:33.802: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-19 13:50:33.802: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-20 03:50:48.540: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:00.063: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:00.063: [INFO] Profiles total count: 1
+2026-12-21 07:10:00.063: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:00.063: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:00.063: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:00.063: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 07:10:00.063: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 07:10:00.063: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 07:10:00.063: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:04.860: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:08.894: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:08.894: [INFO] Profiles total count: 1
+2026-12-21 07:10:08.894: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:08.894: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:08.894: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:08.894: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 07:10:08.894: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 07:10:08.894: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 07:10:08.894: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:15.020: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:17.428: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:17.428: [INFO] Profiles total count: 1
+2026-12-21 07:10:17.428: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:17.428: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:17.428: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:17.428: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 07:10:17.428: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 07:10:17.428: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 07:10:17.428: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:21.640: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:25.847: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:25.847: [INFO] Profiles total count: 1
+2026-12-21 07:10:25.847: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:25.847: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:25.847: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:25.847: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 07:10:25.847: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 07:10:25.847: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 07:10:25.847: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:28.142: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:29.054: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:29.054: [INFO] Profiles total count: 1
+2026-12-21 07:10:29.054: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:29.054: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:29.054: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:29.054: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 07:10:29.054: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 07:10:29.054: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 07:10:29.054: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:32.067: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:34.421: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:34.421: [INFO] Profiles total count: 1
+2026-12-21 07:10:34.421: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:34.421: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 07:10:34.421: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 07:10:34.421: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 07:10:34.421: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 07:10:34.421: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 07:10:34.421: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 07:10:43.903: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 13:31:04.562: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 13:31:04.562: [INFO] Profiles total count: 1
+2026-12-21 13:31:04.562: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 13:31:04.562: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-21 13:31:04.562: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-21 13:31:04.562: [INFO] OnDoneLoading sync enabled: 0
+2026-12-21 13:31:04.562: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-21 13:31:04.562: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-21 13:31:04.562: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-21 15:31:18.948: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:12:52.017: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:12:52.017: [INFO] Profiles total count: 1
+2026-12-22 04:12:52.017: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:12:52.017: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:12:52.017: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:12:52.017: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 04:12:52.017: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 04:12:52.017: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 04:12:52.017: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:12:54.289: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:13:47.396: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:13:47.396: [INFO] Profiles total count: 1
+2026-12-22 04:13:47.396: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:13:47.396: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:13:47.396: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:13:47.396: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 04:13:47.396: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 04:13:47.396: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 04:13:47.396: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:13:47.463: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:14:11.166: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:14:11.166: [INFO] Profiles total count: 1
+2026-12-22 04:14:11.166: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:14:11.166: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:14:11.166: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:14:11.166: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 04:14:11.166: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 04:14:11.166: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 04:14:11.166: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:22:08.764: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 04:36:47.579: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:36:47.579: [INFO] Profiles total count: 1
+2026-12-22 04:36:47.579: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:36:47.579: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 04:36:47.580: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 04:36:47.580: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 04:36:47.580: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 04:36:47.580: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 04:36:47.580: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 05:50:31.485: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 06:00:53.980: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 06:00:53.980: [INFO] Profiles total count: 1
+2026-12-22 06:00:53.980: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 06:00:53.980: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 06:00:53.980: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 06:00:53.980: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 06:00:53.980: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 06:00:53.980: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 06:00:53.980: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 06:04:48.671: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 06:07:37.835: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 06:07:37.835: [INFO] Profiles total count: 1
+2026-12-22 06:07:37.835: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 06:07:37.835: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 06:07:37.835: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-13T05:17:48.576Z
+2026-12-22 06:07:37.835: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 06:07:37.835: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 06:07:37.835: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 06:07:37.835: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 06:51:03.621: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 06:53:14.643: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 06:53:14.643: [INFO] Profiles total count: 1
+2026-12-22 06:53:14.643: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 06:53:14.643: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 06:53:14.643: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 06:53:14.643: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 06:53:14.643: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 06:53:14.643: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 06:53:14.643: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 07:13:54.664: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 12:58:38.910: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 12:58:38.910: [INFO] Profiles total count: 1
+2026-12-22 12:58:38.910: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 12:58:38.910: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 12:58:38.910: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 12:58:38.910: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 12:58:38.910: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 12:58:38.910: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 12:58:38.910: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 12:58:44.960: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 13:35:33.852: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 13:35:33.852: [INFO] Profiles total count: 1
+2026-12-22 13:35:33.852: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 13:35:33.852: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 13:35:33.852: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 13:35:33.852: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 13:35:33.852: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 13:35:33.852: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 13:35:33.852: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 13:35:33.939: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 13:38:14.029: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 13:38:14.029: [INFO] Profiles total count: 1
+2026-12-22 13:38:14.029: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 13:38:14.029: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 13:38:14.029: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 13:38:14.029: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 13:38:14.029: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 13:38:14.029: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 13:38:14.029: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 13:38:14.127: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 13:39:19.947: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 13:39:19.947: [INFO] Profiles total count: 1
+2026-12-22 13:39:19.947: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 13:39:19.947: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-22 13:39:19.947: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-22 13:39:19.947: [INFO] OnDoneLoading sync enabled: 0
+2026-12-22 13:39:19.947: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-22 13:39:19.947: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-22 13:39:19.947: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-22 14:49:20.124: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 06:03:47.765: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 06:03:47.765: [INFO] Profiles total count: 1
+2026-12-23 06:03:47.765: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 06:03:47.765: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 06:03:47.765: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 06:03:47.765: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 06:03:47.765: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 06:03:47.765: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 06:03:47.765: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 06:31:53.279: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 06:46:34.864: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 06:46:34.864: [INFO] Profiles total count: 1
+2026-12-23 06:46:34.864: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 06:46:34.864: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 06:46:34.864: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 06:46:34.864: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 06:46:34.864: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 06:46:34.864: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 06:46:34.864: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 06:49:10.307: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:00:56.233: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:00:56.233: [INFO] Profiles total count: 1
+2026-12-23 13:00:56.233: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:00:56.233: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:00:56.233: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:00:56.233: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 13:00:56.234: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 13:00:56.234: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 13:00:56.234: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:01:27.408: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:04:35.441: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:04:35.441: [INFO] Profiles total count: 1
+2026-12-23 13:04:35.441: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:04:35.441: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:04:35.441: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:04:35.441: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 13:04:35.441: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 13:04:35.441: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 13:04:35.441: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:04:53.887: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:05:31.547: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:05:31.547: [INFO] Profiles total count: 1
+2026-12-23 13:05:31.547: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:05:31.547: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:05:31.547: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:05:31.547: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 13:05:31.547: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 13:05:31.547: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 13:05:31.547: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:05:31.665: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:05:59.309: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:05:59.309: [INFO] Profiles total count: 1
+2026-12-23 13:05:59.309: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:05:59.309: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:05:59.309: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:05:59.309: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 13:05:59.309: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 13:05:59.309: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 13:05:59.309: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:05:59.405: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:06:54.006: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:06:54.006: [INFO] Profiles total count: 1
+2026-12-23 13:06:54.006: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:06:54.006: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:06:54.006: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:06:54.006: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 13:06:54.006: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 13:06:54.006: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 13:06:54.006: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:06:58.412: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:07:21.448: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:07:21.448: [INFO] Profiles total count: 1
+2026-12-23 13:07:21.448: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:07:21.448: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:07:21.448: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:07:21.448: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 13:07:21.448: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 13:07:21.448: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 13:07:21.448: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:07:21.554: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 13:09:07.796: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:09:07.796: [INFO] Profiles total count: 1
+2026-12-23 13:09:07.796: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:09:07.796: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-23 13:09:07.796: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-23 13:09:07.796: [INFO] OnDoneLoading sync enabled: 0
+2026-12-23 13:09:07.796: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-23 13:09:07.796: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-23 13:09:07.796: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-23 15:20:22.137: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 13:56:53.393: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 13:56:53.393: [INFO] Profiles total count: 1
+2026-12-25 13:56:53.393: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 13:56:53.393: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 13:56:53.393: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 13:56:53.393: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 13:56:53.393: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 13:56:53.393: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 13:56:53.393: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:04:14.179: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:06:54.774: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:06:54.774: [INFO] Profiles total count: 1
+2026-12-25 14:06:54.774: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:06:54.774: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:06:54.774: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:06:54.774: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 14:06:54.774: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 14:06:54.774: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 14:06:54.774: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:07:50.942: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:09:19.057: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:09:19.057: [INFO] Profiles total count: 1
+2026-12-25 14:09:19.057: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:09:19.057: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:09:19.057: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:09:19.057: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 14:09:19.057: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 14:09:19.057: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 14:09:19.057: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:25:09.789: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:25:27.144: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:25:27.144: [INFO] Profiles total count: 1
+2026-12-25 14:25:27.144: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:25:27.144: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:25:27.144: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:25:27.144: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 14:25:27.144: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 14:25:27.144: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 14:25:27.144: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:25:56.404: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 14:27:14.232: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:27:14.232: [INFO] Profiles total count: 1
+2026-12-25 14:27:14.232: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:27:14.232: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-25 14:27:14.232: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-25 14:27:14.232: [INFO] OnDoneLoading sync enabled: 0
+2026-12-25 14:27:14.232: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-25 14:27:14.232: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-25 14:27:14.232: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-25 15:59:55.910: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:07:13.605: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:07:13.605: [INFO] Profiles total count: 1
+2026-12-26 04:07:13.605: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:07:13.605: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:07:13.605: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:07:13.605: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 04:07:13.605: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 04:07:13.605: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 04:07:13.605: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:07:14.655: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:07:30.703: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:07:30.703: [INFO] Profiles total count: 1
+2026-12-26 04:07:30.703: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:07:30.703: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:07:30.703: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:07:30.703: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 04:07:30.703: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 04:07:30.703: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 04:07:30.703: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:07:37.529: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:07:46.548: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:07:46.548: [INFO] Profiles total count: 1
+2026-12-26 04:07:46.548: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:07:46.548: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:07:46.548: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:07:46.548: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 04:07:46.548: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 04:07:46.548: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 04:07:46.548: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:07:51.105: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:09:02.543: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:09:02.543: [INFO] Profiles total count: 1
+2026-12-26 04:09:02.543: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:09:02.543: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:09:02.543: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:09:02.543: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 04:09:02.543: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 04:09:02.543: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 04:09:02.543: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:09:05.169: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:09:22.850: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:09:22.850: [INFO] Profiles total count: 1
+2026-12-26 04:09:22.850: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:09:22.850: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:09:22.850: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:09:22.850: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 04:09:22.850: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 04:09:22.850: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 04:09:22.850: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:09:32.350: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:09:53.219: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:09:53.220: [INFO] Profiles total count: 1
+2026-12-26 04:09:53.220: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:09:53.220: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 04:09:53.220: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 04:09:53.220: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 04:09:53.220: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 04:09:53.220: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 04:09:53.220: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 04:19:12.280: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 13:29:19.130: [INFO] CurrentProfilePath: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:29:19.130: [INFO] Profiles total count: 1
+2026-12-26 13:29:19.130: [INFO] Profile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 13:29:19.130: [INFO] LastUsedProfileDir: D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:29:19.130: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\WorkSpace\Courses\nareshit\advancejava\servlet\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-22T06:42:22.235Z
+2026-12-26 13:29:19.130: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 13:29:19.130: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 13:29:19.130: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 13:29:19.130: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 15:55:55.971: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
