@@ -37,8 +37,7 @@ a {
 	display: inline-block;
 	margin-top: 15px;
 	padding: 10px 20px;
-	background: #4f46e5;
-	color: white;
+	color: #4f46e5;
 	text-decoration: none;
 	border-radius: 5px;
 }
@@ -48,25 +47,13 @@ a {
 
 	<div class="message-container">
 		<%
-		int rowCount = (int) request.getAttribute("rowCount");
-
-		if (rowCount == 0) {
-		%>
-
-		<div class="error">Failed to register user</div>
-
-		<%
-		} else {
-		%>
-
-		<div class="success">User registered successfully</div>
-		<%
-		}
+		String msg = (String) request.getAttribute("msg");
+		out.println("<div> " + msg + "</div>");
 		%>
 
 	</div>
-	
- 	<jsp:include page="login.html"></jsp:include>
+
+	<jsp:include page="login.html"></jsp:include>
 
 </body>
 </html>

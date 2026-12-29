@@ -28,7 +28,7 @@ public class RegisterUserServlet extends HttpServlet {
 		int rowCount = new RegisterUserDAO().insertUserData(user);
 
 		System.out.println(user.getFristname() + " - > " + user.getLastname());
-		req.setAttribute("rowCount", rowCount);
+		req.setAttribute("msg", "user registered succssfully");
 		req.getRequestDispatcher("register.jsp").forward(req, res);
 
 	}
