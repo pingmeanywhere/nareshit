@@ -28,20 +28,20 @@
 
 		<div>
 			<label for="lastname">Last Name</label> <input type="text"
-				id="lastname" name="lastname" value="<%= ub.getLastname()() %>"  />
+				id="lastname" name="lastname" value="<%= ub.getLastname() %>"  />
 		</div>
 
 		<div>
 			<label for="mailid">Mail ID</label> <input type="text" id="mailid"
-				name="mailid"  value="<%= ub.getMailid()() %>" />
+				name="mailid"  value="<%= ub.getMailid() %>" />
 		</div>
 
 		<div>
 			<label for="phoneno">Phone Number</label> <input type="text"
-				id="phoneno" name="phoneno" value="<%= ub.getPhoneno()() %>"  />
+				id="phoneno" name="phoneno" value="<%= ub.getPhoneno()%>"  />
 		</div>
 
-		<button type="submit">Register</button>
+		<button type="submit">Update</button>
 
 	</form>
 
